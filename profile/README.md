@@ -4,6 +4,21 @@ LaporPak is a public issue reporting platform that helps citizens submit infrast
 
 ---
 
+## Achievement
+
+**2nd Place - I/O Festival UNTAR 2026**  
+Category: **Web Development**
+
+LaporPak was awarded 2nd place in the Web Development category at I/O Festival UNTAR 2026.
+
+<p align="center">
+  <img src="assets/io-festival-untar-2026-1.jpeg" alt="LaporPak I/O Festival UNTAR 2026 documentation 1" width="32%" />
+  <img src="assets/io-festival-untar-2026-2.jpeg" alt="LaporPak I/O Festival UNTAR 2026 documentation 2" width="32%" />
+  <img src="assets/io-festival-untar-2026-3.jpeg" alt="LaporPak I/O Festival UNTAR 2026 documentation 3" width="32%" />
+</p>
+
+---
+
 ## Organization Description
 
 LaporPak connects citizens, government agencies, field officers, and administrators in one reporting workflow: citizens raise issues with photos and location data, agencies process and resolve reports, and admins manage the operational data behind the system.
